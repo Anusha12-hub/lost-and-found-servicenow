@@ -1,0 +1,845 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=2667000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>lost_amp_found__matchmaker</internal_name>
+        <label_cache>[{"name":"Created_1.current","label":"Trigger - Record Created➛Lost and Found Item Record","reference":"x_2068093_studen_0_lost_and_found_item","reference_display":"Lost and Found Item","type":"reference","base_type":"reference","usedInstances":{"9390e9a9-89ec-47a3-9378-00204ed96abf":[null],"b959e9b6-b033-4732-9014-e82572b693a9":["record"]},"attributes":{}},{"name":"Created_1.current.building_location","label":"Trigger - Record Created➛Lost and Found Item Record➛Building Location","reference":"","reference_display":"Building Location","type":"string","base_type":"string","parent_table_name":"x_2068093_studen_0_lost_and_found_item","column_name":"building_location","usedInstances":{"9390e9a9-89ec-47a3-9378-00204ed96abf":[null]}},{"name":"9390e9a9-89ec-47a3-9378-00204ed96abf.Records","label":"1 - Look Up Records➛Lost and Found Item Records","reference":"x_2068093_studen_0_lost_and_found_item","reference_display":"Lost and Found Item","type":"records","base_type":"records","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"9390e9a9-89ec-47a3-9378-00204ed96abf.Count","label":"1 - Look Up Records➛Count","reference_display":"Count","type":"integer","base_type":"integer","usedInstances":{"8059efe6-3528-4b6b-8596-aef6b018aca5":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.contact_email","label":"Trigger - Record Created➛Lost and Found Item Record➛Contact email","reference":"","reference_display":"Contact email","type":"string","base_type":"string","parent_table_name":"x_2068093_studen_0_lost_and_found_item","column_name":"contact_email","usedInstances":{"b959e9b6-b033-4732-9014-e82572b693a9":["record"],"94b21b61-8316-4b03-bb48-2301e9e4a61a":["record","ah_to"]}}]</label_cache>
+        <master_snapshot>276baa0093e58310c178fcb6dd03d6bb</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Lost &amp; found  Matchmaker</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>f98b6e0093e58310c178fcb6dd03d689</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 14:30:40</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1721ee4493658310c178fcb6dd03d627</sys_id>
+        <sys_mod_count>26</sys_mod_count>
+        <sys_name>Lost &amp; found  Matchmaker</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Student Lost and Found" source="x_2068093_studen_0">556102c893a18310c178fcb6dd03d633</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Student Lost and Found">556102c893a18310c178fcb6dd03d633</sys_scope>
+        <sys_update_name>sys_hub_flow_1721ee4493658310c178fcb6dd03d627</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 15:15:56</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>f5ab624093e58310c178fcb6dd03d654</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=1721ee4493658310c178fcb6dd03d627"/>
+    <sys_variable_value action="delete_multiple" query="document_key=1721ee4493658310c178fcb6dd03d627"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_2068093_studen_0_lost_and_found_item">post_type=lost^status=active<item display_value="Lost" endquery="false" field="post_type" goto="false" newquery="false" operator="=" or="false" value="lost"/>
+            <item endquery="false" field="status" goto="false" newquery="false" operator="=" or="false" value="active"/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 15:15:54</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>f98b6e0093e58310c178fcb6dd03d689</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Student Lost and Found">556102c893a18310c178fcb6dd03d633</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 15:15:54</sys_updated_on>
+        <table>x_2068093_studen_0_lost_and_found_item</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>1721ee4493658310c178fcb6dd03d627</identifier>
+        <identifier_type>flow</identifier_type>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 15:15:54</sys_created_on>
+        <sys_id>358b6e0093e58310c178fcb6dd03d68b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 15:15:55</sys_updated_on>
+        <trigger display_value="">f98b6e0093e58310c178fcb6dd03d689</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=1721ee4493658310c178fcb6dd03d627^sys_idNOT IN358b6e0093e58310c178fcb6dd03d68b"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=1721ee4493658310c178fcb6dd03d627"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=1721ee4493658310c178fcb6dd03d627^sys_idNOT INbb21e2cc93658310c178fcb6dd03d6bd"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>1721ee4493658310c178fcb6dd03d627</id>
+        <name>Lost &amp; found  Matchmaker</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 14:30:42</sys_created_on>
+        <sys_id>bb21e2cc93658310c178fcb6dd03d6bd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 14:30:42</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=bb21e2cc93658310c178fcb6dd03d6bd"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=1721ee4493658310c178fcb6dd03d627^sys_idNOT IN3681aecc93658310c178fcb6dd03d6c4,9b91220093a58310c178fcb6dd03d656"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Lost &amp; found  Matchmaker">1721ee4493658310c178fcb6dd03d627</model>
+        <model_id>1721ee4493658310c178fcb6dd03d627</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_1721ee4493658310c178fcb6dd03d627</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 14:32:16</sys_created_on>
+        <sys_id>3681aecc93658310c178fcb6dd03d6c4</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Student Lost and Found">556102c893a18310c178fcb6dd03d633</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 15:00:02</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=3681aecc93658310c178fcb6dd03d6c4"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Lost &amp; found  Matchmaker">1721ee4493658310c178fcb6dd03d627</model>
+        <model_id>1721ee4493658310c178fcb6dd03d627</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_1721ee4493658310c178fcb6dd03d627</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 14:32:35</sys_created_on>
+        <sys_id>9b91220093a58310c178fcb6dd03d656</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Student Lost and Found">556102c893a18310c178fcb6dd03d633</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 15:00:06</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=9b91220093a58310c178fcb6dd03d656"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=1721ee4493658310c178fcb6dd03d627"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=1721ee4493658310c178fcb6dd03d627"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=1721ee4493658310c178fcb6dd03d627^sys_idNOT IN2491eecc93658310c178fcb6dd03d6a7"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Lost &amp; found  Matchmaker">1721ee4493658310c178fcb6dd03d627</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 14:32:24</sys_created_on>
+        <sys_id>2491eecc93658310c178fcb6dd03d6a7</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 15:08:31</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY227jNhD9FUFPLeAFKMnXvG2dBA2QbgDH2z6kqUBJpE2UlrwipcRd5N871M2yLo4dK7vOiwGTNHnm8MyZoR++6xw7hOsX+hw7nOg9nfmShD7m882awLBUw7aPV2puhX0PyyDc6BcyjEhPp2GwmpPVmmMJiynmAgaD0COhfmH09BjziNxvxI0HO8Hvk22yPfVsGr4/2yYajtHEsoWMPOLbyOaBkDacZtMggk8myQp+4DEBR23+zH53C4s0WKRdq0XaTbrIXTLuhcTXLx4ee/oah3CoVIC+V6aYQuVSF09MglzLsEwTIXPcN5yh5RimZ2GCEGxYZagShWwgaksBeZbE94hXsFPjMCTYu/P5plixhCtI+VrhZ8H+g93HSK2jBLC7JJ0rvtoZK+mwuwyYS+7WkgV+OpLiTCcDHq38Lyl+xSehOOIy5xNGIgH7kbWCrEBkiOj9Mnia5QdeMz+JLpvkgYt58Q1LGTInkkQowinjQL2dciOCKEzQz66md7NL+6/P8+nvVzN7dnU/n91M51eX+ksSl/0tUjumCDMsdhrOSyGCa0a4ukCxETbcZE8XbsjW8rMrWZxr8aW31fc08D2WsFLTuJtPiV2N59HvEzlCrTJ3SyfmUl8rXSvF/B0hZHlK5v8IiWUk0gGcwj9WxcMhxh7BLSp2aEnFZR4agMoGSsqx7tNzNnKIoPsI/SRJZ8b1VkWvAo/wy+12OkwuFqBx5q8jqdh6wr4Utgxs7Hl2iUe1FDC9JvE0trrOX1d4GPmwhV3cUF3nCZEFo7dMQAAPkKX35FuUXsMnsCyak5ecAMvpbXbCLPK1AG4WPjQ3CoE7qeU2SG9WeJFRDhty4sqSSuhXUf72BxOC+YtSEG0YEs5qEIrTlfvnAadQxIlYHru0gPqVxBVuKyXt6Mw3DEodQk00UnlvIMuhBhqhAaaehZBrljK/DqYVpawI5l0c4Lj8F4lU+QFKrFKcgUflXDlIRvGuBnMSlEQym5l2A83oCJqpoFXs0jrKLwtZpsOXu+rcF1rHnQP2Ygy/8A61TbXgAH+kPHgCqz7dGx3s/rsIVd9ZdSd1hMZ8bbtC+yWj89f380kahGQ/nt0V5+SQ20vJZY39TQfeaFHDmZA+QWCJFrihM5hMHBeblI6GI2IaFW/cwmjE9iE88RXxxU3qbfPHRuHETXo7whlPAFhzyaMBnu6PmTAb3TGd+xg++LSEZzZADW2unK5mhwvOPJLPdZvttaPjbX6fmvF0PHEHxmjkjuANBBlP+8TBRt8c4MloaI0HlYyvQdkHUzYw80NeRuqFq4C0uMHXdOq8Hv7vKVtBpFTl6OQa7kPTm2xRvLqLwqluSUs8Jgi1L4H/6Wa7TrsnUA+T1/I7FfNDQKlr134oKieQy1pzAUh+g/EdJKplbeHs7F5nFUXFu7Ge/Doj/fFgQq1mP6KTJj/agmmHefa9yIH5E7dmYlNTcqj+48Y0au0i3iDhikzK7cWe/qcrUozOSTHfjxTr5J4rz8XWJ+lbwH6gepc0IR0WPQWB2AEte/lloMGEBmdqjGrZf5rE05yNJpcEGObQa8P5mgJzqonvqTF1ZIW+fyqutLevlT4Y1rLW7PyqWkU33b6tiTfCg4HV0mlPqm/rJkCv4D37Gnd0zsRNKbi30B23b3XPxlJXkuyuIg4sYp1G3VzJTou6sZa9FvXpVWrfPwMNKM60/jz+D59RZ7MSIAAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=1721ee4493658310c178fcb6dd03d627^sys_idNOT IN0f37a64893a58310c178fcb6dd03d67c,d062aa8c93658310c178fcb6dd03d602"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Lost &amp; found  Matchmaker">1721ee4493658310c178fcb6dd03d627</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>8059efe6-3528-4b6b-8596-aef6b018aca5</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 14:57:09</sys_created_on>
+        <sys_id>0f37a64893a58310c178fcb6dd03d67c</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_scope display_value="Student Lost and Found">556102c893a18310c178fcb6dd03d633</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-01 14:19:07</sys_updated_on>
+        <ui_id>94b21b61-8316-4b03-bb48-2301e9e4a61a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2YXW/bNhSG/wqja8+Vv+PcZTaMBkjaog46DE0hUCQVcaFEjaTiekH++w4lWpLtzLUbD0uwXJqf7zl8Hx7RXx88Tr0zr09P/WEY9fHI73V7vn/aHY/D3jjyT0djv0Oo1/JSnDAYqRiRyv6+xyK3DQ8PE8WwYTTotEmuFEtNm8jUYGIClmAuHh9hNOU6E3j5xU2CFhJzQWG0d/b1W8vLsIL1DVPe2cNG174CBQ6ZgKHXWN0ygz6vhG4KN8vM/qaS5AmIDfiq8dItMHU96GIKPTDJqvJbHvtuWEoZyImw0KzlJTil2Ei1rFogE/RjKuqGmKcGljzXWhIOWdLIxAwVeUELbmKEUSms7dn1vmv+F4jrde1SEYMcEKuVp4RTUOQ1mgOXUui+qLujKTZ4blROTK6qTEtOmC6zSVmEc2EmzbZywMfMcJmWUwwOxWq2FHmSfiiT6FULNE4y1yCGZTY3NljYHAKP5rFcfF6JnfG0yKLLipAEi+pXNGdYkXjGmbBHneZJCGNbHjZG8TA3ViaYQsCoep+gkGr3gpFMsOIoE5xlPL0NMiXvebEhyE/atwJ+tCMhFzBf89u0DeaEWNtwerg9g/Zp0fwFK24Dv4JlYPJjy9NLPRFY6zp8yH/wZ27Vl8lYl2NnB4Xh7GSieGbOYat75oJ9bDngOuNdfqb92reNNWvojkDUHgpqoqwbnlbkaNpqu2zORR/KDsdS50CWSkc5lK6BH1MiXpKDjJNX4XPqr+PzD9i8DFwqCPbmZZ2Lf8f7YBIdlAZ2sRWb/wQTPyLBHw7DcBgORr3ah2MS0VEYDfGI9GrfLeD+VAlWd2VdaeDQ2ebB3QyHMbGHlhUTcOeKnDL020rULp0OklBKuMTSTUJA6btZkd2KkO6zqk1pTWQkgsMUS6gxlSTbWFcgE2ODuEbaFm10LRF3UTVmtNBS5ijJtYFhBnrW4FsrW/2Xy52zg2udPumVVwHm8QEc7C4EuDY2jgMjD/v0Q9tk7jnrMHL3CKKqZnI7IgeohvNLbzf4nK8aHZu93WyWxWoLzUZx8l8uJq+FAitc8IQXhij5PT4YdKenmL9mI0KO+3m2x+YrQ08m20oOMXT/54rNm6NfnaM7O1/RbLjmo/DYlt5j95Wlf93wdHiwqQdvpv6fmHqw21ZkzUg6D/9gxDSM/UmCSwzHAl1hQ2I0k3lKUSQV+l3mCl1K+PC9MCw52SbgkKkHfs78OKYVKvMqoqeiPASZ4duHzX9OzPHxwDutFHXX71lJlw02bnLf75EMWc2/GJ4uE8KUlCaExNwVnfTGuymHsff8BJ2jlC0Q8J6gGGsUMpaiDDBgtHxrJpYT9ydomIPtIXPIZrl4sMrIvjUVNGj7vsykglfpJ3gya4ZgGrkr5hGcZLlGYCYDqCX2RXvPFI+WiEewtX3P2lX0San+XVbK28bXRfda1B92g+xx7FWxLQ99ywXu7ohNIjZujvfXV5f1vTF6ZqkdDga94dvN8examy1olyqZZS62I9fbb38D6H0PTC0aAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=0f37a64893a58310c178fcb6dd03d67c"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Lost &amp; found  Matchmaker">1721ee4493658310c178fcb6dd03d627</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 14:35:56</sys_created_on>
+        <sys_id>d062aa8c93658310c178fcb6dd03d602</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Student Lost and Found">556102c893a18310c178fcb6dd03d633</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-01 14:19:06</sys_updated_on>
+        <ui_id>9390e9a9-89ec-47a3-9378-00204ed96abf</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VX2WrjMBT9FePnEOw6TdO+DSmBQhdoS186rZBtORGj2B4tWRry73O12DGJ20kgHVrmJaC76J57dY6sPK98mvoX/iDrBQEOTwdnQRBFQdDvRwkO4zjqJ3EQ92K/4+d4SiBS4pgRWM4wU3q9QCdBfxCcR0hIlZIcBYgVQiKcpygrFPxSSaaQkFJRMrx8cnnXEORBkDfSQd6VDUomlKWc5P7F80vHLzGHopJw/2K15doXNcMxYRD66GBvdSGXZb1Exmdt180079Y6Cp5qKEHHJwtJ8pQAhgwzQTr+FDrBsuDL2sIJTu9ytjFMaC5hR18HLwR9g7qDQMdlBLpKiPXVS+TmZc3ZJZb4QXKVSMVdaDIpaEKEnUdKMqyYHDZtNuCulLTIbYpt22YXTE3zWzsOv96gOh6wKAEgSKkb1chdG9nDpJjfVyhHNDczcU5WJJjVKywlp7GSGs/KJ4xMYSM0xWVJ8zEqeTGjJhmwTLtjBotuxoo5FBV0nHdxooF3Ya64OwL7pTE/YU51FzewDSQDIMqAIcgeoSgUN6OcoYQpYRwc58Lu5a87vliKIcNCbDqHkaPfSuO2c3AdIzs0nZJwWsofsMWMuObWnb2EcxpsKJcUeUo1CtFQT6mlogn3U0F+agTzKiSWSlgLNlVfYwXk11PTE9abWO9qNQSeSZKisJsoDkciuzuh6/Wu+v5Z3WMK2kyzEvSwOc62ETtp79iu2zZw0g6PJm3o4zuJG4p/PW0frlY7gr9INjn7kGSnGz6JgktkZ9nQ7K6aDub5HhAqnt9pZnrx8j1UjuYZJSxt+4KNtGPrC3byf37BviTJARA8lMzp0ZzR3DxHAOhnsT/4+Io93+KZodeG+8aGRbKrAezJwns7WAl7wKmU8AC1vUeLpwVidd8bymzf9ZXRCSA6mgCik+MIYFW3WQ+yZebVC1SfZhX/puPxdjxQsJEQrtsEdlDN8NCaJ+tdAUcHKbhJNuu5fIdzR36qvqPIzmdeARNIdfWQ1S+a03RM5KZ6FZUWco7Zrza/YxyqDsq09wnP3t6Hsu2HG4mCUhAnAg6v+e4N4Xm0e4eEHWs+7ArZA0s1jhu88O5rMK0I3TUCSidjczbNe+SqtjqS9474YPyyX9LqsFo1WJ3Zt/i3eDwhvPwBJR2jRjoRAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d062aa8c93658310c178fcb6dd03d602"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=1721ee4493658310c178fcb6dd03d627"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=1721ee4493658310c178fcb6dd03d627^sys_idNOT IN1e34228093a58310c178fcb6dd03d614"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">84f76a8893a58310c178fcb6dd03d6c3</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Lost &amp; found  Matchmaker">1721ee4493658310c178fcb6dd03d627</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 14:43:59</sys_created_on>
+        <sys_id>1e34228093a58310c178fcb6dd03d614</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Student Lost and Found">556102c893a18310c178fcb6dd03d633</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 15:15:04</sys_updated_on>
+        <ui_id>8059efe6-3528-4b6b-8596-aef6b018aca5</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2UX2/aMBTFv0qVZ4icBCjhreqENGldpbXqy1ZFN/YNWHPsLHagDPHdd50/FK2gTdUe94bPte895+Yn9oFpXNU4+2hurJUrHSy+Po8Cqb1Gv/eBhhKDRcCNFtJJo7NWGAUbUI0v3IHja7RXS9NoQbqQtlKwe7pQ5mupRI39nApq6uawDhb730puV2GmIEdFXR5cLfWKnktBp4JBEaU84kk8S2LG4vkkymdJHsUiAYSE7g0PbwfbV59aZXQxj59Huh0mmVp4WxEbBfjiUAuk0QUoi6OgBC3AmXp3VGoEca/Vq7CW2lG7wF9+sfIn9Y6nU3+xQMrIsSsej1m/t07mayM53lfeYKc4yFX/hhvVlPpzl8NvHAtolBs2TkpjqR9W3rR30VsqHtZm+2UYuJS6DdgXleGgjidwtIa8cWj9h0GFJTXKSqgqWk5W1WYj28fkpQxXig5hocyWhnqGQuDeeEg7gnBJ+odWfoJa+hR31IYedzZzsJJnLW/UztUU4dCuJfvReENdwD5K1m2DLlhey8rd0JwN9q4Po7ewnnC636dJyjCFdDxPkY8n15CM0+R6PiaA2ARFOoO8CG+JU3c4fGsYS5C95fm9bf4F9ylMi2nEpue5n8zOcX+G+Muwx3+A3X+ev2SdMfYf9lPYpc06aPts7fB3s/7swe4m2I4bgVxaMvLotY/D/7cv7AgAyU+lram/+wiv2uEXduVdxQkGAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=1721ee4493658310c178fcb6dd03d627"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=1721ee4493658310c178fcb6dd03d627"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_1721ee4493658310c178fcb6dd03d627</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 14:32:34</sys_created_on>
+        <sys_id>0f91220093a58310c178fcb6dd03d650</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Student Lost and Found" source="x_2068093_studen_0">556102c893a18310c178fcb6dd03d633</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Student Lost and Found">556102c893a18310c178fcb6dd03d633</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 14:32:34</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_1721ee4493658310c178fcb6dd03d627</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 14:32:38</sys_created_on>
+        <sys_id>40a1620093a58310c178fcb6dd03d6ba</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Student Lost and Found" source="x_2068093_studen_0">556102c893a18310c178fcb6dd03d633</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Student Lost and Found">556102c893a18310c178fcb6dd03d633</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 14:32:38</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_1721ee4493658310c178fcb6dd03d627"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_1721ee4493658310c178fcb6dd03d627"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>lost_amp_found__matchmaker</internal_name>
+        <label_cache>[{"name":"Created_1.current","label":"Trigger - Record Created➛Lost and Found Item Record","reference":"x_2068093_studen_0_lost_and_found_item","reference_display":"Lost and Found Item","type":"reference","base_type":"reference","usedInstances":{"9390e9a9-89ec-47a3-9378-00204ed96abf":[null],"b959e9b6-b033-4732-9014-e82572b693a9":["record"]},"attributes":{}},{"name":"Created_1.current.building_location","label":"Trigger - Record Created➛Lost and Found Item Record➛Building Location","reference":"","reference_display":"Building Location","type":"string","base_type":"string","parent_table_name":"x_2068093_studen_0_lost_and_found_item","column_name":"building_location","usedInstances":{"9390e9a9-89ec-47a3-9378-00204ed96abf":[null]}},{"name":"9390e9a9-89ec-47a3-9378-00204ed96abf.Records","label":"1 - Look Up Records➛Lost and Found Item Records","reference":"x_2068093_studen_0_lost_and_found_item","reference_display":"Lost and Found Item","type":"records","base_type":"records","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"9390e9a9-89ec-47a3-9378-00204ed96abf.Count","label":"1 - Look Up Records➛Count","reference_display":"Count","type":"integer","base_type":"integer","usedInstances":{"8059efe6-3528-4b6b-8596-aef6b018aca5":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.contact_email","label":"Trigger - Record Created➛Lost and Found Item Record➛Contact email","reference":"","reference_display":"Contact email","type":"string","base_type":"string","parent_table_name":"x_2068093_studen_0_lost_and_found_item","column_name":"contact_email","usedInstances":{"b959e9b6-b033-4732-9014-e82572b693a9":["record"],"94b21b61-8316-4b03-bb48-2301e9e4a61a":["record","ah_to"]}}]</label_cache>
+        <master>true</master>
+        <name>Lost &amp; found  Matchmaker</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Lost &amp; found  Matchmaker">1721ee4493658310c178fcb6dd03d627</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 15:15:28</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>276baa0093e58310c178fcb6dd03d6bb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Student Lost and Found">556102c893a18310c178fcb6dd03d633</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 15:15:28</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=276baa0093e58310c178fcb6dd03d6bb"/>
+    <sys_variable_value action="delete_multiple" query="document_key=276baa0093e58310c178fcb6dd03d6bb"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=276baa0093e58310c178fcb6dd03d6bb"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=276baa0093e58310c178fcb6dd03d6bb^sys_idNOT INa76baa0093e58310c178fcb6dd03d6bc"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>276baa0093e58310c178fcb6dd03d6bb</id>
+        <name>Lost &amp; found  Matchmaker</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 15:15:28</sys_created_on>
+        <sys_id>a76baa0093e58310c178fcb6dd03d6bc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 15:15:28</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=a76baa0093e58310c178fcb6dd03d6bc"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=276baa0093e58310c178fcb6dd03d6bb^sys_idNOT IN2f6baa0093e58310c178fcb6dd03d6bd,4d7bea0093e58310c178fcb6dd03d68b"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Lost &amp; found  Matchmaker">276baa0093e58310c178fcb6dd03d6bb</model>
+        <model_id>276baa0093e58310c178fcb6dd03d6bb</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_276baa0093e58310c178fcb6dd03d6bb</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 15:15:29</sys_created_on>
+        <sys_id>2f6baa0093e58310c178fcb6dd03d6bd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Student Lost and Found">556102c893a18310c178fcb6dd03d633</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 15:15:29</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=2f6baa0093e58310c178fcb6dd03d6bd"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Lost &amp; found  Matchmaker">276baa0093e58310c178fcb6dd03d6bb</model>
+        <model_id>276baa0093e58310c178fcb6dd03d6bb</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_276baa0093e58310c178fcb6dd03d6bb</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 15:15:34</sys_created_on>
+        <sys_id>4d7bea0093e58310c178fcb6dd03d68b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Student Lost and Found">556102c893a18310c178fcb6dd03d633</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 15:15:34</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=4d7bea0093e58310c178fcb6dd03d68b"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=276baa0093e58310c178fcb6dd03d6bb"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=276baa0093e58310c178fcb6dd03d6bb"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=276baa0093e58310c178fcb6dd03d6bb^sys_idNOT INdf7b2e0093e58310c178fcb6dd03d653"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Lost &amp; found  Matchmaker">276baa0093e58310c178fcb6dd03d6bb</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 15:15:44</sys_created_on>
+        <sys_id>df7b2e0093e58310c178fcb6dd03d653</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 15:15:44</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY227jNhD9FUFPLeAFKMnXvG2dBA2QbgDH2z6kqUBJpE2UlrwipcRd5N871M2yLo4dK7vOiwGTNHnm8MyZoR++6xw7hOsX+hw7nOg9nfmShD7m882awLBUw7aPV2puhX0PyyDc6BcyjEhPp2GwmpPVmmMJiynmAgaD0COhfmH09BjziNxvxI0HO8Hvk22yPfVsGr4/2yYajtHEsoWMPOLbyOaBkDacZtMggk8myQp+4DEBR23+zH53C4s0WKRdq0XaTbrIXTLuhcTXLx4ee/oah3CoVIC+V6aYQuVSF09MglzLsEwTIXPcN5yh5RimZ2GCEGxYZagShWwgaksBeZbE94hXsFPjMCTYu/P5plixhCtI+VrhZ8H+g93HSK2jBLC7JJ0rvtoZK+mwuwyYS+7WkgV+OpLiTCcDHq38Lyl+xSehOOIy5xNGIgH7kbWCrEBkiOj9Mnia5QdeMz+JLpvkgYt58Q1LGTInkkQowinjQL2dciOCKEzQz66md7NL+6/P8+nvVzN7dnU/n91M51eX+ksSl/0tUjumCDMsdhrOSyGCa0a4ukCxETbcZE8XbsjW8rMrWZxr8aW31fc08D2WsFLTuJtPiV2N59HvEzlCrTJ3SyfmUl8rXSvF/B0hZHlK5v8IiWUk0gGcwj9WxcMhxh7BLSp2aEnFZR4agMoGSsqx7tNzNnKIoPsI/SRJZ8b1VkWvAo/wy+12OkwuFqBx5q8jqdh6wr4Utgxs7Hl2iUe1FDC9JvE0trrOX1d4GPmwhV3cUF3nCZEFo7dMQAAPkKX35FuUXsMnsCyak5ecAMvpbXbCLPK1AG4WPjQ3CoE7qeU2SG9WeJFRDhty4sqSSuhXUf72BxOC+YtSEG0YEs5qEIrTlfvnAadQxIlYHru0gPqVxBVuKyXt6Mw3DEodQk00UnlvIMuhBhqhAaaehZBrljK/DqYVpawI5l0c4Lj8F4lU+QFKrFKcgUflXDlIRvGuBnMSlEQym5l2A83oCJqpoFXs0jrKLwtZpsOXu+rcF1rHnQP2Ygy/8A61TbXgAH+kPHgCqz7dGx3s/rsIVd9ZdSd1hMZ8bbtC+yWj89f380kahGQ/nt0V5+SQ20vJZY39TQfeaFHDmZA+QWCJFrihM5hMHBeblI6GI2IaFW/cwmjE9iE88RXxxU3qbfPHRuHETXo7whlPAFhzyaMBnu6PmTAb3TGd+xg++LSEZzZADW2unK5mhwvOPJLPdZvttaPjbX6fmvF0PHEHxmjkjuANBBlP+8TBRt8c4MloaI0HlYyvQdkHUzYw80NeRuqFq4C0uMHXdOq8Hv7vKVtBpFTl6OQa7kPTm2xRvLqLwqluSUs8Jgi1L4H/6Wa7TrsnUA+T1/I7FfNDQKlr134oKieQy1pzAUh+g/EdJKplbeHs7F5nFUXFu7Ge/Doj/fFgQq1mP6KTJj/agmmHefa9yIH5E7dmYlNTcqj+48Y0au0i3iDhikzK7cWe/qcrUozOSTHfjxTr5J4rz8XWJ+lbwH6gepc0IR0WPQWB2AEte/lloMGEBmdqjGrZf5rE05yNJpcEGObQa8P5mgJzqonvqTF1ZIW+fyqutLevlT4Y1rLW7PyqWkU33b6tiTfCg4HV0mlPqm/rJkCv4D37Gnd0zsRNKbi30B23b3XPxlJXkuyuIg4sYp1G3VzJTou6sZa9FvXpVWrfPwMNKM60/jz+D59RZ7MSIAAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=276baa0093e58310c178fcb6dd03d6bb^sys_idNOT IN0f7b2e0093e58310c178fcb6dd03d651,327b2e0093e58310c178fcb6dd03d650"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Lost &amp; found  Matchmaker">276baa0093e58310c178fcb6dd03d6bb</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>8059efe6-3528-4b6b-8596-aef6b018aca5</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 15:15:43</sys_created_on>
+        <sys_id>0f7b2e0093e58310c178fcb6dd03d651</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Student Lost and Found">556102c893a18310c178fcb6dd03d633</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 15:15:43</sys_updated_on>
+        <ui_id>94b21b61-8316-4b03-bb48-2301e9e4a61a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2YXW/bNhSG/wqja8+Vv+PcZTaMBkjaog46DE0hUCQVcaFEjaTiekH++w4lWpLtzLUbD0uwXJqf7zl8Hx7RXx88Tr0zr09P/WEY9fHI73V7vn/aHY/D3jjyT0djv0Oo1/JSnDAYqRiRyv6+xyK3DQ8PE8WwYTTotEmuFEtNm8jUYGIClmAuHh9hNOU6E3j5xU2CFhJzQWG0d/b1W8vLsIL1DVPe2cNG174CBQ6ZgKHXWN0ygz6vhG4KN8vM/qaS5AmIDfiq8dItMHU96GIKPTDJqvJbHvtuWEoZyImw0KzlJTil2Ei1rFogE/RjKuqGmKcGljzXWhIOWdLIxAwVeUELbmKEUSms7dn1vmv+F4jrde1SEYMcEKuVp4RTUOQ1mgOXUui+qLujKTZ4blROTK6qTEtOmC6zSVmEc2EmzbZywMfMcJmWUwwOxWq2FHmSfiiT6FULNE4y1yCGZTY3NljYHAKP5rFcfF6JnfG0yKLLipAEi+pXNGdYkXjGmbBHneZJCGNbHjZG8TA3ViaYQsCoep+gkGr3gpFMsOIoE5xlPL0NMiXvebEhyE/atwJ+tCMhFzBf89u0DeaEWNtwerg9g/Zp0fwFK24Dv4JlYPJjy9NLPRFY6zp8yH/wZ27Vl8lYl2NnB4Xh7GSieGbOYat75oJ9bDngOuNdfqb92reNNWvojkDUHgpqoqwbnlbkaNpqu2zORR/KDsdS50CWSkc5lK6BH1MiXpKDjJNX4XPqr+PzD9i8DFwqCPbmZZ2Lf8f7YBIdlAZ2sRWb/wQTPyLBHw7DcBgORr3ah2MS0VEYDfGI9GrfLeD+VAlWd2VdaeDQ2ebB3QyHMbGHlhUTcOeKnDL020rULp0OklBKuMTSTUJA6btZkd2KkO6zqk1pTWQkgsMUS6gxlSTbWFcgE2ODuEbaFm10LRF3UTVmtNBS5ijJtYFhBnrW4FsrW/2Xy52zg2udPumVVwHm8QEc7C4EuDY2jgMjD/v0Q9tk7jnrMHL3CKKqZnI7IgeohvNLbzf4nK8aHZu93WyWxWoLzUZx8l8uJq+FAitc8IQXhij5PT4YdKenmL9mI0KO+3m2x+YrQ08m20oOMXT/54rNm6NfnaM7O1/RbLjmo/DYlt5j95Wlf93wdHiwqQdvpv6fmHqw21ZkzUg6D/9gxDSM/UmCSwzHAl1hQ2I0k3lKUSQV+l3mCl1K+PC9MCw52SbgkKkHfs78OKYVKvMqoqeiPASZ4duHzX9OzPHxwDutFHXX71lJlw02bnLf75EMWc2/GJ4uE8KUlCaExNwVnfTGuymHsff8BJ2jlC0Q8J6gGGsUMpaiDDBgtHxrJpYT9ydomIPtIXPIZrl4sMrIvjUVNGj7vsykglfpJ3gya4ZgGrkr5hGcZLlGYCYDqCX2RXvPFI+WiEewtX3P2lX0San+XVbK28bXRfda1B92g+xx7FWxLQ99ywXu7ohNIjZujvfXV5f1vTF6ZqkdDga94dvN8examy1olyqZZS62I9fbb38D6H0PTC0aAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=0f7b2e0093e58310c178fcb6dd03d651"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Lost &amp; found  Matchmaker">276baa0093e58310c178fcb6dd03d6bb</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 15:15:42</sys_created_on>
+        <sys_id>327b2e0093e58310c178fcb6dd03d650</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Student Lost and Found">556102c893a18310c178fcb6dd03d633</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 15:15:42</sys_updated_on>
+        <ui_id>9390e9a9-89ec-47a3-9378-00204ed96abf</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VX2WrjMBT9FePnEOw6TdO+DSmBQhdoS186rZBtORGj2B4tWRry73O12DGJ20kgHVrmJaC76J57dY6sPK98mvoX/iDrBQEOTwdnQRBFQdDvRwkO4zjqJ3EQ92K/4+d4SiBS4pgRWM4wU3q9QCdBfxCcR0hIlZIcBYgVQiKcpygrFPxSSaaQkFJRMrx8cnnXEORBkDfSQd6VDUomlKWc5P7F80vHLzGHopJw/2K15doXNcMxYRD66GBvdSGXZb1Exmdt180079Y6Cp5qKEHHJwtJ8pQAhgwzQTr+FDrBsuDL2sIJTu9ytjFMaC5hR18HLwR9g7qDQMdlBLpKiPXVS+TmZc3ZJZb4QXKVSMVdaDIpaEKEnUdKMqyYHDZtNuCulLTIbYpt22YXTE3zWzsOv96gOh6wKAEgSKkb1chdG9nDpJjfVyhHNDczcU5WJJjVKywlp7GSGs/KJ4xMYSM0xWVJ8zEqeTGjJhmwTLtjBotuxoo5FBV0nHdxooF3Ya64OwL7pTE/YU51FzewDSQDIMqAIcgeoSgUN6OcoYQpYRwc58Lu5a87vliKIcNCbDqHkaPfSuO2c3AdIzs0nZJwWsofsMWMuObWnb2EcxpsKJcUeUo1CtFQT6mlogn3U0F+agTzKiSWSlgLNlVfYwXk11PTE9abWO9qNQSeSZKisJsoDkciuzuh6/Wu+v5Z3WMK2kyzEvSwOc62ETtp79iu2zZw0g6PJm3o4zuJG4p/PW0frlY7gr9INjn7kGSnGz6JgktkZ9nQ7K6aDub5HhAqnt9pZnrx8j1UjuYZJSxt+4KNtGPrC3byf37BviTJARA8lMzp0ZzR3DxHAOhnsT/4+Io93+KZodeG+8aGRbKrAezJwns7WAl7wKmU8AC1vUeLpwVidd8bymzf9ZXRCSA6mgCik+MIYFW3WQ+yZebVC1SfZhX/puPxdjxQsJEQrtsEdlDN8NCaJ+tdAUcHKbhJNuu5fIdzR36qvqPIzmdeARNIdfWQ1S+a03RM5KZ6FZUWco7Zrza/YxyqDsq09wnP3t6Hsu2HG4mCUhAnAg6v+e4N4Xm0e4eEHWs+7ArZA0s1jhu88O5rMK0I3TUCSidjczbNe+SqtjqS9474YPyyX9LqsFo1WJ3Zt/i3eDwhvPwBJR2jRjoRAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=327b2e0093e58310c178fcb6dd03d650"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=276baa0093e58310c178fcb6dd03d6bb"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=276baa0093e58310c178fcb6dd03d6bb^sys_idNOT IN2a7b2e0093e58310c178fcb6dd03d64d"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">84f76a8893a58310c178fcb6dd03d6c3</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Lost &amp; found  Matchmaker">276baa0093e58310c178fcb6dd03d6bb</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 15:15:40</sys_created_on>
+        <sys_id>2a7b2e0093e58310c178fcb6dd03d64d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 15:15:41</sys_updated_on>
+        <ui_id>8059efe6-3528-4b6b-8596-aef6b018aca5</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXW/aMBT9K5WfQ2QSoA1vFRXSpHaV1qovWxXd2A5Yc+wsdqAs4r/vOh+AVqqt2x73hs/9OvfkHtEQU7uydvbRXFsrV5rMPz8HRGqP4e+GaCgEmRNmNJdOGp22QEA2oGofuAPH1sJeLE2tOeJc2lLB7umNMFtLxSvRzymhwm5OVGTe/BSSHKtzCvk4YWMWR7M4ojS6moyzWZyNIx6DgBgbKsiEwtTFQPDitkWCN5m7Xelx6yqpV/37tu/yMICm4p7VmAZEvDihuUA+OSgrAlKA5uBMtTsglQB+r9URWEvtsB3xyS9WfseB0XTqE3OBKzLRBQ/PtJetg/MbcIBUaubqqk9layOZsJ04XORQK7c4xbqE+9Kv2pU4yNRQbVRd6I+dIuTQYPhKiNQWSYjSb+qp93vkD2uz/TSwXErdqtIHlWGgDi9wqF1WO8+nIUKJAhulBZQlKpqWldnIthi5FOFK4SPMldniUH93ITBPPERhIVwiftPCT1BJv8UdtsHijmYGVrK0vVFshzIJsg+I3dmFAmuPS6K66bfaU+xW7pdLO318Catk6a5x8kb0e+yD1yd/cu1Nk8QJFQkko6tEsNHkEuJREl9ejfA46UTwZAZZHi7w2t1+/6WmNBb0tSv+tM373JPANJ+O6fS8eyazc+4545t3Wib6hWX89/pNx1BK/1vmry0jbdoder9bO/wfOubZ26ObedCaSYvUHj32Yfgv8YEdHpdkp9DWVF/9Ukds/wM5ixrXlQYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=276baa0093e58310c178fcb6dd03d6bb"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=276baa0093e58310c178fcb6dd03d6bb"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_276baa0093e58310c178fcb6dd03d6bb</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 15:15:36</sys_created_on>
+        <sys_id>217b2e0093e58310c178fcb6dd03d603</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Student Lost and Found" source="x_2068093_studen_0">556102c893a18310c178fcb6dd03d633</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Student Lost and Found">556102c893a18310c178fcb6dd03d633</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 15:15:36</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_276baa0093e58310c178fcb6dd03d6bb</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 15:15:32</sys_created_on>
+        <sys_id>a07bea0093e58310c178fcb6dd03d687</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Student Lost and Found" source="x_2068093_studen_0">556102c893a18310c178fcb6dd03d633</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Student Lost and Found">556102c893a18310c178fcb6dd03d633</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 15:15:32</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_276baa0093e58310c178fcb6dd03d6bb"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_276baa0093e58310c178fcb6dd03d6bb"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>1721ee4493658310c178fcb6dd03d627</sys_id>
+        <latest_snapshot>276baa0093e58310c178fcb6dd03d6bb</latest_snapshot>
+        <compiler_build>glide-australia-02-11-2026__patch1-03-23-2026_03-31-2026_1137.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=1721ee4493658310c178fcb6dd03d627^sys_idNOT INc28b6e0093e58310c178fcb6dd03d68e"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"c28b6e0093e58310c178fcb6dd03d68e","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id>1721ee4493658310c178fcb6dd03d627</plan_id>
+        <snapshot>b71b07f593f9c710c178fcb6dd03d6a9</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 15:15:55</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c28b6e0093e58310c178fcb6dd03d68e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 15:15:55</sys_updated_on>
+        <trigger display_value="">f98b6e0093e58310c178fcb6dd03d689</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=1721ee4493658310c178fcb6dd03d627"/>
+</record_update>

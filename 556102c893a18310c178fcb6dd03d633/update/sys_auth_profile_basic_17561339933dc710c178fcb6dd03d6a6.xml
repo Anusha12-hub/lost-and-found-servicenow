@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_auth_profile_basic">
+    <sys_auth_profile_basic action="INSERT_OR_UPDATE">
+        <name>GitHub-Anusha</name>
+        <password>﷞﷟﷒a5969739933dc710c178fcb6dd03d602﷬﷔1﷬﷭fOCyFgGeY7bsiioxG4Cxmw==yBLFQYrCruS3anSpzAJioXmwWxe4mU8y7uKO1VZoAdf3W_oDQNT0fu0ybNKkdJZyb_upPyddoP4=﷮﷯</password>
+        <sys_class_name>sys_auth_profile_basic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-01 15:09:24</sys_created_on>
+        <sys_id>17561339933dc710c178fcb6dd03d6a6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>GitHub-Anusha</sys_name>
+        <sys_package display_value="Student Lost and Found" source="x_2068093_studen_0">556102c893a18310c178fcb6dd03d633</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Student Lost and Found">556102c893a18310c178fcb6dd03d633</sys_scope>
+        <sys_update_name>sys_auth_profile_basic_17561339933dc710c178fcb6dd03d6a6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-01 15:09:24</sys_updated_on>
+        <username>Anusha12-hub</username>
+    </sys_auth_profile_basic>
+</record_update>

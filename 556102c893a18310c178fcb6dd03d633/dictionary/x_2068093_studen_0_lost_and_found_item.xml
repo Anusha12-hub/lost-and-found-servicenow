@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="3ab3c68c93a18310c178fcb6dd03d64d" label="Lost and Found Item" max_length="40" name="x_2068093_studen_0_lost_and_found_item" type="collection">
+        <element label="Building Location" max_length="100" name="building_location" type="string"/>
+        <element choice="3" label="Post Type" max_length="40" name="post_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Found" sequence="1" value="found"/>
+                <element inactive_on_update="false" label="Lost" sequence="0" value="lost"/>
+            </choice>
+        </element>
+        <element label="Contact email" max_length="100" name="contact_email" type="string"/>
+        <element label="Keep my email private" max_length="40" name="keep_my_email_private" type="boolean"/>
+        <element label="Specific Details" max_length="100" name="specific_details" type="string"/>
+        <element label="Item Name" max_length="100" name="item_name" type="string"/>
+        <element label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Active" sequence="0" value="active"/>
+                <element inactive_on_update="false" label="Claimed" sequence="1" value="claimed"/>
+            </choice>
+        </element>
+    </element>
+</database>

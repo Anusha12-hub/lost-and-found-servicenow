@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>false</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description>Allow delete for records in x_2068093_studen_0_lost_and_found_item, for users with role x_2068093_studen_0.admin.</description>
+        <local_or_existing>Existing</local_or_existing>
+        <name>x_2068093_studen_0_lost_and_found_item</name>
+        <operation display_value="delete">delete</operation>
+        <script/>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 12:26:41</sys_created_on>
+        <sys_id>03c4cecc93a18310c178fcb6dd03d6b3</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>x_2068093_studen_0_lost_and_found_item</sys_name>
+        <sys_package display_value="Student Lost and Found" source="x_2068093_studen_0">556102c893a18310c178fcb6dd03d633</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Student Lost and Found">556102c893a18310c178fcb6dd03d633</sys_scope>
+        <sys_update_name>sys_security_acl_03c4cecc93a18310c178fcb6dd03d6b3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 12:26:46</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+</record_update>
