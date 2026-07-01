@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>keep_my_email_private</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Hide Email if Private</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+       if (isLoading || newValue === '') {
+           return;
+       }
+
+       // If 'Keep my email private' is checked (true), hide the email field
+       if (newValue == 'true') {
+           g_form.setDisplay('contact_email', false);
+       } else {
+           // If unchecked, show the email field
+           g_form.setDisplay('contact_email', true);
+       }
+   }]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-13 14:14:25</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>78fcd6c093658310c178fcb6dd03d6be</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Hide Email if Private</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Student Lost and Found" source="x_2068093_studen_0">556102c893a18310c178fcb6dd03d633</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Student Lost and Found">556102c893a18310c178fcb6dd03d633</sys_scope>
+        <sys_update_name>sys_script_client_78fcd6c093658310c178fcb6dd03d6be</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-13 14:14:25</sys_updated_on>
+        <table>x_2068093_studen_0_lost_and_found_item</table>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>
